@@ -1,0 +1,12 @@
+# Processing exported applications
+application.*/
+windows-*/
+linux-*/
+macos-*/
+*.class
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
